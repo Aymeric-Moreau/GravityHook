@@ -28,7 +28,7 @@ gradient = SubResource("Gradient_p4jeo")
 [node name="ScèneTest" type="Node2D" unique_id=2136168295]
 
 [node name="player" parent="." unique_id=1296045762 groups=["Player"] instance=ExtResource("1_n0l7y")]
-position = Vector2(8992, 750)
+position = Vector2(8932, 712)
 swing_speed_multiplier = 0.9
 
 [node name="testingchamber" type="Node2D" parent="." unique_id=613565545]
