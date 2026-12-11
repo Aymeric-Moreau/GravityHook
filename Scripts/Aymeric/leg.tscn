@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://bcun8cq8r2o2n"]
+
+[ext_resource type="Script" uid="uid://6jqjwh01gvew" path="res://leg.gd" id="1_1dgjc"]
+[ext_resource type="Texture2D" uid="uid://cp7h7oaxyw2g5" path="res://Assets/Aymeric/5 - Vzb1280.png" id="2_orkay"]
+[ext_resource type="Texture2D" uid="uid://ivp4qn7i6143" path="res://Assets/Aymeric/3 - MpK8sk3.png" id="3_xvhrp"]
+[ext_resource type="Texture2D" uid="uid://c0aetavqmnxis" path="res://Assets/Aymeric/2 - odcvMly.png" id="4_v6day"]
+
+[node name="Leg" type="Marker2D" unique_id=1789382951]
+position = Vector2(17.2, 25.415)
+script = ExtResource("1_1dgjc")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2127121124]
+position = Vector2(48, 0)
+rotation = 1.5707964
+texture = ExtResource("2_orkay")
+
+[node name="Joint1" type="Marker2D" parent="." unique_id=1179454760]
+position = Vector2(90, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Joint1" unique_id=2015492179]
+position = Vector2(68, 0)
+rotation = -1.5707964
+texture = ExtResource("3_xvhrp")
+
+[node name="Joint2" type="Marker2D" parent="Joint1" unique_id=965957372]
+position = Vector2(132, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Joint1/Joint2" unique_id=472176359]
+position = Vector2(71, 0)
+rotation = -1.5707964
+texture = ExtResource("4_v6day")
+
+[node name="hand" type="Marker2D" parent="Joint1/Joint2" unique_id=1470745622]
+position = Vector2(140, 0)
