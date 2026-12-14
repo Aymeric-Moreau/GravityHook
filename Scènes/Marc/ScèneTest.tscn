@@ -26,9 +26,11 @@ colors = PackedColorArray(0.68307734, 0.6830774, 0.68307734, 1, 1, 1, 1, 1)
 gradient = SubResource("Gradient_p4jeo")
 
 [node name="ScèneTest" type="Node2D" unique_id=2136168295]
+position = Vector2(-39, 289)
 
 [node name="player" parent="." unique_id=1296045762 groups=["Player"] instance=ExtResource("1_n0l7y")]
-position = Vector2(8932, 712)
+position = Vector2(13131, -4069)
+base_swing_speed = 160.0
 swing_speed_multiplier = 0.9
 
 [node name="testingchamber" type="Node2D" parent="." unique_id=613565545]
@@ -1117,6 +1119,20 @@ scale = Vector2(2.9769325, -2.3358026)
 skew = -3.027916e-05
 shape = SubResource("RectangleShape2D_5h0dj")
 
+[node name="bloc58" type="StaticBody2D" parent="level_test/blocs" unique_id=1017156041]
+position = Vector2(8051, -3859)
+rotation = 1.5707964
+scale = Vector2(-13.765146, 2.7051895)
+
+[node name="Sprite2D" type="Sprite2D" parent="level_test/blocs/bloc58" unique_id=1784230466]
+scale = Vector2(0.23208454, 46.529564)
+texture = SubResource("GradientTexture1D_5hgaw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="level_test/blocs/bloc58" unique_id=78130575]
+scale = Vector2(2.9769325, -2.3358026)
+skew = -3.027916e-05
+shape = SubResource("RectangleShape2D_5h0dj")
+
 [node name="bloc49" type="StaticBody2D" parent="level_test/blocs" unique_id=1883886219]
 position = Vector2(11392, 1343)
 scale = Vector2(2.5599885, 19.720001)
@@ -1188,6 +1204,11 @@ scale = Vector2(1.5403081, 1.3704133)
 position = Vector2(3626.0635, -2587.6548)
 rotation = -7.853982
 scale = Vector2(1.5403081, 1.3704133)
+
+[node name="gravity field19" parent="level_test/gravity_fields" unique_id=2085994001 instance=ExtResource("4_u1fjq")]
+position = Vector2(3621.2764, -2120.4065)
+rotation = -4.712389
+scale = Vector2(1.4977562, 1.7024622)
 
 [node name="gravity field15" parent="level_test/gravity_fields" unique_id=692971938 instance=ExtResource("4_u1fjq")]
 position = Vector2(4003.7231, -2590.6199)
@@ -1342,6 +1363,21 @@ scale = Vector2(0.2332347, -46.33636)
 texture = SubResource("GradientTexture1D_5h0dj")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="level_test/blocs_grav/BlocGrav26" unique_id=1684763788]
+scale = Vector2(2.9769325, -2.3358026)
+skew = -3.027916e-05
+shape = SubResource("RectangleShape2D_5h0dj")
+
+[node name="BlocGrav27" type="StaticBody2D" parent="level_test/blocs_grav" unique_id=469528834]
+position = Vector2(11343.998, -2397)
+scale = Vector2(2.8580322, -4.0566287)
+collision_layer = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="level_test/blocs_grav/BlocGrav27" unique_id=1347147260]
+rotation = 3.1415927
+scale = Vector2(0.2332347, -46.33636)
+texture = SubResource("GradientTexture1D_5h0dj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="level_test/blocs_grav/BlocGrav27" unique_id=1392931174]
 scale = Vector2(2.9769325, -2.3358026)
 skew = -3.027916e-05
 shape = SubResource("RectangleShape2D_5h0dj")
@@ -1806,6 +1842,11 @@ position = Vector2(12220, -3550)
 rotation = 3.1415927
 scale = Vector2(24.371855, 3.0340197)
 
+[node name="killzone39" parent="level_test/killzones" unique_id=1751159915 instance=ExtResource("2_p4jeo")]
+position = Vector2(10775, -3549.9998)
+rotation = 3.1415927
+scale = Vector2(24.371855, 3.0340197)
+
 [node name="killzone35" parent="level_test/killzones" unique_id=2021420382 instance=ExtResource("2_p4jeo")]
 position = Vector2(13237, -5216.9995)
 rotation = 1.5707964
@@ -1861,6 +1902,26 @@ position = Vector2(14903.001, -1914.9995)
 rotation = 5.4870186
 scale = Vector2(20.327955, -3.6303291)
 
+[node name="killzone41" parent="level_test/killzones" unique_id=1802040683 instance=ExtResource("2_p4jeo")]
+position = Vector2(9071, -2329.0002)
+rotation = 6.2831855
+scale = Vector2(28.20795, -3.6303291)
+
+[node name="killzone44" parent="level_test/killzones" unique_id=1579815018 instance=ExtResource("2_p4jeo")]
+position = Vector2(8053.9995, -2575)
+rotation = 7.853982
+scale = Vector2(28.20795, -3.6303291)
+
+[node name="killzone42" parent="level_test/killzones" unique_id=1809051266 instance=ExtResource("2_p4jeo")]
+position = Vector2(10111.999, -4411)
+rotation = 7.853982
+scale = Vector2(28.20795, -3.6303291)
+
+[node name="killzone43" parent="level_test/killzones" unique_id=1833057847 instance=ExtResource("2_p4jeo")]
+position = Vector2(9301, -5452.0005)
+rotation = 9.424778
+scale = Vector2(28.20795, -3.6303291)
+
 [node name="killzone23" parent="level_test/killzones" unique_id=1485993540 instance=ExtResource("2_p4jeo")]
 position = Vector2(14408, -827.99994)
 rotation = 4.712389
@@ -1882,9 +1943,24 @@ rotation = 6.2831855
 scale = Vector2(12.578767, 2.813902)
 
 [node name="killzone30" parent="level_test/killzones" unique_id=663163386 instance=ExtResource("2_p4jeo")]
-position = Vector2(14153, -2334)
+position = Vector2(13662, -2334)
+rotation = 6.2831855
+scale = Vector2(39.56437, 2.8139048)
+
+[node name="killzone37" parent="level_test/killzones" unique_id=1638144498 instance=ExtResource("2_p4jeo")]
+position = Vector2(11270.999, -954)
 rotation = 6.2831855
 scale = Vector2(37.48437, 2.8139048)
+
+[node name="killzone38" parent="level_test/killzones" unique_id=901487414 instance=ExtResource("2_p4jeo")]
+position = Vector2(12520, -1583.0001)
+rotation = 4.712389
+scale = Vector2(26.204964, 2.8139048)
+
+[node name="killzone40" parent="level_test/killzones" unique_id=924109991 instance=ExtResource("2_p4jeo")]
+position = Vector2(10107, -1583)
+rotation = 4.712389
+scale = Vector2(26.204964, 2.8139048)
 
 [node name="killzone27" parent="level_test/killzones" unique_id=2034510639 instance=ExtResource("2_p4jeo")]
 position = Vector2(15568, 298)
